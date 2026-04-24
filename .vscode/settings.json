@@ -3,7 +3,7 @@
   "idf.openOcdConfigs": [
     "board/esp32s3-builtin.cfg"
   ],
-  "idf.port": "detect",
+  "idf.port": "/dev/tty.usbserial-10",
   "idf.currentSetup": "/Users/zeenlong/.espressif/v6.0/esp-idf",
   "idf.customExtraVars": {
     "IDF_TARGET": "esp32s3"
@@ -13,5 +13,6 @@
     "--background-index",
     "--query-driver=**",
     "--compile-commands-dir=/Users/zeenlong/Desktop/ATK_Project/00_basic/build"
-  ]
+  ],
+  "idf.flashType": "UART"
 }
